@@ -2,7 +2,7 @@
   <img src="images/lld-repo-logo.png" width="350" height="200">
 </p>
 <p align="center">
-  <a href="https://blog.algomaster.io/">Join Free Newsletter</a>
+  <a href="https://algomaster.io/learn/lld/course-introduction">Master Low-Level Design (LLD)</a>
 </p>
 
 This repository contains resources to learn Low Level Design (LLD) / Object Oriented Design (OOD) and prepare for interviews. It covers OOP fundamentals, design patterns, UML, concurrency and commonly asked interview questions.
