@@ -5,7 +5,7 @@ class PhoneState {
   hangup() {}
 }
 
-// Concerte Class for phoneState
+// Concrete Class for phoneState
 
 // State-1 : Phone is in Ringing State
 class Ringing extends PhoneState {

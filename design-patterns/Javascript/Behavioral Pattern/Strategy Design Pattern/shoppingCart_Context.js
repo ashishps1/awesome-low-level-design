@@ -29,7 +29,7 @@ class ShoppinCart {
     // Adding reduce method to calculate the total bill
     const Total = this.items.reduce((total, item) => total + item.price, 0);
 
-    // Checks if paymentMethod is choosen to proceed for checkout
+    // Checks if paymentMethod is chosen to proceed for checkout
     if (this.paymentMethod) {
       console.log(`Total Bill: $${Total}`);
       this.paymentMethod.pay(Total);
