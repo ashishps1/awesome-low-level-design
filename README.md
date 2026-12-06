@@ -153,6 +153,7 @@ This repository contains resources to learn Low Level Design (LLD) / Object Orie
 - [Coursera - Object-Oriented Design](https://www.coursera.org/learn/object-oriented-design)
 - [Coursera - Design Patterns](https://www.coursera.org/learn/design-patterns)
 - [Github - Awesome Design Patterns](https://github.com/DovAmir/awesome-design-patterns)
+- [github-repo-health-metrics-mcp](https://github.com/theluckystrike/github-repo-health-metrics-mcp) - Zero-key MCP server for inspecting open source repository health metrics and language breakdowns.
 
 ## 🤝 Contributing
 Contributions are welcome! If you'd like to add a new problem, improve existing content, or fix errors:
