@@ -88,6 +88,11 @@ This repository contains resources to learn Low Level Design (LLD) / Object Orie
 - [Design Parking Lot](problems/parking-lot.md)
 - [Design Stack Overflow](problems/stack-overflow.md)
 - [Design a Vending Machine](problems/vending-machine.md)
+
+  Run the Python vending machine example now, within your browser:
+
+  [![Run the Python vending machine example on env.now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/ashishps1/awesome-low-level-design?entrypoint=solutions/python/vendingmachine/vending_machine_demo.py)
+
 - [Design Logging Framework](problems/logging-framework.md)
 - [Design Traffic Signal Control System](problems/traffic-signal.md)
 - [Design Coffee Vending Machine](problems/coffee-vending-machine.md)
