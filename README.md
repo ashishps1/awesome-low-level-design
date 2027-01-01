@@ -86,6 +86,7 @@ This repository contains resources to learn Low Level Design (LLD) / Object Orie
 ### Easy Problems
 
 - [Design Parking Lot](problems/parking-lot.md)
+- [Parking Lot: class design and working Java implementation](https://www.faangplus.com/practice/lld/key-problems/booking-reservation/topic-pages/machine-coding-parking-lot)
 - [Design Stack Overflow](problems/stack-overflow.md)
 - [Design a Vending Machine](problems/vending-machine.md)
 - [Design Logging Framework](problems/logging-framework.md)
