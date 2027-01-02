@@ -98,14 +98,18 @@ Car is moving!
 
 ## Composition with Abstract Classes
 
-Using abstract classes with composition allows for greater flexibility and loose coupling.
+Using abstract classes with composition allows for greater flexibility and loose coupling. Here, each `Car` takes exclusive ownership of its engine through a `std::unique_ptr<Engine>`. When the car is destroyed, its engine is destroyed with it. This example uses C++14 or later.
 
 ```cpp
 #include <iostream>
+#include <memory>
+#include <utility>
+
 using namespace std;
 
 class Engine {
 public:
+    virtual ~Engine() = default;
     virtual void start() = 0; // Pure virtual function
 };
 
@@ -125,9 +129,9 @@ public:
 
 class Car {
 private:
-    Engine* engine;
+    unique_ptr<Engine> engine;
 public:
-    Car(Engine* e) : engine(e) {}
+    explicit Car(unique_ptr<Engine> e) : engine(std::move(e)) {}
     void startCar() {
         engine->start();
         cout << "Car is ready to go!" << endl;
@@ -135,15 +139,12 @@ public:
 };
 
 int main() {
-    PetrolEngine petrolEngine;
-    DieselEngine dieselEngine;
-    
-    Car petrolCar(&petrolEngine);
+    Car petrolCar(make_unique<PetrolEngine>());
     petrolCar.startCar();
-    
-    Car dieselCar(&dieselEngine);
+
+    Car dieselCar(make_unique<DieselEngine>());
     dieselCar.startCar();
-    
+
     return 0;
 }
 ```
